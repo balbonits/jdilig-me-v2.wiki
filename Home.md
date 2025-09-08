@@ -80,5 +80,11 @@ This documentation is actively maintained and updated with each major feature ad
 
 ---
 
+## 📜 Legal & Licensing
+
+- **[License](https://github.com/balbonits/jdilig-me-v2/wiki/License)** - MIT License with usage guidelines and third-party attributions
+
+---
+
 *Last Updated: January 2025*  
 *Documentation Version: GitHub Wiki v1.0*
