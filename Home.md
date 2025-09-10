@@ -56,7 +56,8 @@ Historical records, planning documents, and project metadata.
 ### **For Developers**
 1. Read **[AI Project Setup](https://github.com/balbonits/jdilig-me-v2/wiki/AI-Project-Setup)** for project context
 2. Review **[Tech Debt](https://github.com/balbonits/jdilig-me-v2/wiki/Tech-Debt)** for current technical status  
-3. Check **[Test Coverage Report](https://github.com/balbonits/jdilig-me-v2/wiki/Test-Coverage-Report)** for testing approach
+3. Study **[CSS Design Patterns](https://github.com/balbonits/jdilig-me-v2/wiki/CSS-Design-Patterns)** for styling architecture and patterns
+4. Check **[Test Coverage Report](https://github.com/balbonits/jdilig-me-v2/wiki/Test-Coverage-Report)** for testing approach
 
 ### **For Content Contributors**
 1. Follow **[Add Project Simple](https://github.com/balbonits/jdilig-me-v2/wiki/Add-Project-Simple)** for new projects
